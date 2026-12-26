@@ -60,7 +60,7 @@
 ## 🚀 Cài đặt nhanh
 
 ```bash
-git clone https://github.com/<your-username>/fastfetch-art.git
+git clone https://github.com/TonuruRikkon/fastfetch-art.git
 cd fastfetch-art
 ./install.sh
 ```
